@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Secure Evolutionary Model Fusion for Personalized LMs"
-image: /images/smf.png
+image: /images/SMF.png
 categories: research
 author: "Md Tanzib Hosain"
 venue: Findings of EACL 2027
