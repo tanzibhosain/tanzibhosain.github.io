@@ -4,7 +4,7 @@ title:  "Secure Evolutionary Model Fusion for Personalized LMs"
 image: /images/SMF.png
 categories: research
 author: "Md Tanzib Hosain"
-venue: Findings of EACL 2027
+venue: Findings of EACL 2027. Accepted.
 authors: "<strong>Md Tanzib Hosain</strong>, Mohammad Ali Moni, Muhammad Firoz Mridha"
 paper: 
 code: 
