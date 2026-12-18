@@ -1,0 +1,9 @@
+---
+layout: post
+title:  "Group-Conditional Risk-Averse Calibration: Safe Decision Making with Distribution-Free Per-Group Utility Guarantees"
+image: /images/smf.png
+categories: research
+author: "Md Tanzib Hosain"
+venue: TMLR In submission
+authors: "Azmine Toushik Wasi, Md Shafikul Islam, <strong>Md Tanzib Hosain</strong>, Shubhashis Roy Dipta, Adinath Madhavrao Dukre, Imran Razzak, Muhammad Awais, Sara Atito"
+---
