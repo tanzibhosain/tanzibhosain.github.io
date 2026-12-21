@@ -6,6 +6,4 @@ categories: research
 author: "Md Tanzib Hosain"
 venue: Findings of AAMAS 2027. Accepted.
 authors: "<strong>Md Tanzib Hosain</strong>, Azmine Toushik Wasi, Anirban Saha Anik, Md Rizwan Parvez"
-paper: 
-code: 
 ---
